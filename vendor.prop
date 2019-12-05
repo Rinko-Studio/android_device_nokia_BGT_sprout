@@ -170,3 +170,6 @@ persist.timed.enable=true
 
 # Incremental FS
 ro.incremental.enable=true
+
+# Verity
+ro.apk_verity.mode=2
