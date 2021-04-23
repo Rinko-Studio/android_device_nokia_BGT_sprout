@@ -167,3 +167,6 @@ ro.soc.model=SM7250
 
 # Time
 persist.timed.enable=true
+
+# Incremental FS
+ro.incremental.enable=true
