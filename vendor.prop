@@ -87,6 +87,7 @@ vendor.display.qdcm.disable_factory_mode=1
 vendor.display.qdcm.mode_combine=1
 vendor.gralloc.disable_ubwc=0
 ro.surface_flinger.protected_contents=true
+ro.surface_flinger.supports_background_blur=1
 vendor.display.enable_perf_hint_large_comp_cycle=1
 
 # Display (Phase Offsets)
