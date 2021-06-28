@@ -555,6 +555,7 @@ vendor/firmware/mcfcheck.txt
 
 # Fingerprint
 vendor/lib64/hw/fingerprint.fpc.default.so:vendor/lib64/hw/fingerprint.fpc.lito.so
+vendor/lib/hw/fingerprint.fpc.default.so:vendor/lib/hw/fingerprint.fpc.lito.so
 vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
 
 # Gatekeeper
