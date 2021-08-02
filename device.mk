@@ -31,7 +31,8 @@ PRODUCT_PACKAGES += \
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    vendor/qcom/opensource/usb/etc
 
 # A/B
 AB_OTA_POSTINSTALL_CONFIG += \
@@ -461,6 +462,8 @@ PRODUCT_PACKAGES += \
 
 # USB
 $(call inherit-product, vendor/qcom/opensource/usb/vendor_product.mk)
+
+TARGET_KERNEL_VERSION := 4.19
 
 # Vendor service manager
 PRODUCT_PACKAGES += \
