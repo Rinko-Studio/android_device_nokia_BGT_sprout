@@ -289,8 +289,6 @@ PRODUCT_PACKAGES += \
     init.qcom.post_boot.sh \
     init.qcom.rc \
     init.qcom.sh \
-    init.qcom.usb.rc \
-    init.qcom.usb.sh \
     init.recovery.qcom.rc \
     init.target.rc \
     init.nokia.rc \
@@ -462,8 +460,7 @@ PRODUCT_PACKAGES += \
 
 
 # USB
-PRODUCT_PACKAGES += \
-    android.hardware.usb@1.3-service-qti
+$(call inherit-product, vendor/qcom/opensource/usb/vendor_product.mk)
 
 # Vendor service manager
 PRODUCT_PACKAGES += \
