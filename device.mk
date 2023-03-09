@@ -311,9 +311,7 @@ PRODUCT_COPY_FILES += \
 # NFC
 PRODUCT_PACKAGES += \
     com.android.nfc_extras \
-    NfcNci \
     nqnfcinfo \
-    SecureElement \
     Tag
 
 PRODUCT_COPY_FILES += \
