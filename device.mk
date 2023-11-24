@@ -458,10 +458,6 @@ $(call inherit-product, vendor/qcom/opensource/usb/vendor_product.mk)
 
 TARGET_KERNEL_VERSION := 4.19
 
-# Vendor service manager
-PRODUCT_PACKAGES += \
-    vndservicemanager
-
 # Vibrator
 $(call inherit-product, vendor/qcom/opensource/vibrator/vibrator-vendor-product.mk)
 
