@@ -211,7 +211,6 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack@1.0-service \
     gralloc.lito \
     libtinyxml \
-    libvulkan \
     memtrack.lito \
     vendor.display.config@1.11.vendor \
     vendor.display.config@1.5 \
