@@ -6,7 +6,3 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_BGT_sprout.mk
-
-COMMON_LUNCH_CHOICES := \
-    lineage_BGT_sprout-userdebug \
-    lineage_BGT_sprout-eng
