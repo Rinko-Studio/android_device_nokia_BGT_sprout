@@ -177,6 +177,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.btconfigstore@2.0.vendor
 
 # Camera
+PRODUCT_PACKAGES += \
+    libpng.vendor
+
 # PRODUCT_PACKAGES += \
 #     android.hardware.camera.provider@2.4-impl \
 #     android.hardware.camera.provider@2.4-service_64 \
@@ -394,7 +397,10 @@ PRODUCT_PACKAGES += \
 
 # QMI
 PRODUCT_PACKAGES += \
-    libjson
+    libcurl.vendor \
+    libjson \
+    libjsoncpp.vendor \
+    libsqlite.vendor
 
 # QTI
 PRODUCT_PACKAGES += \
