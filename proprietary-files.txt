@@ -65,6 +65,14 @@ vendor/lib64/libadsprpc.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so
 vendor/lib64/vendor.qti.hardware.dsp@1.0.so
+system_ext/lib/libsdsprpc_system.so
+system_ext/lib64/libsdsprpc_system.so
+system_ext/lib64/libmdsprpc_system.so
+system_ext/lib/libmdsprpc_system.so
+system_ext/lib64/libadsprpc_system.so
+system_ext/lib/libadsprpc_system.so
+system_ext/lib64/libcdsprpc_system.so
+system_ext/lib/libcdsprpc_system.so
 
 # ADSP Modules
 vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDADV_Encoder.so
