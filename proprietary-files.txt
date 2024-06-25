@@ -497,9 +497,6 @@ vendor/etc/init/feature_enabler_client.rc
 
 # Firmware
 vendor/firmware/wigig/wigig.ini
-vendor/firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini
-vendor/firmware/wlan/qca_cld/wlan_mac.bin
-vendor/firmware/wlan/qca_cld
 vendor/firmware/2nd-iris3.fw
 vendor/firmware/2nd_iris3_inParm11.txt
 vendor/firmware/2nd_iris3_inParm2.txt
@@ -555,7 +552,6 @@ vendor/firmware/lagoon_ipa_fws.b04
 vendor/firmware/lagoon_ipa_fws.elf
 vendor/firmware/lagoon_ipa_fws.mdt
 vendor/firmware/mcfcheck.txt
-vendor/firmware/wigig
 
 # Fingerprint
 vendor/lib64/hw/fingerprint.fpc.default.so:vendor/lib64/hw/fingerprint.fpc.lito.so
