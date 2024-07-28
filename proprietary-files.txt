@@ -822,10 +822,17 @@ vendor/lib64/unnhal-acc-hta.so
 vendor/lib64/unnhal-acc-hvx.so
 
 # NFC
+vendor/bin/hw/vendor.nxp.hardware.nfc@2.0-service
+vendor/etc/init/vendor.nxp.hardware.nfc@2.0-service.rc
+vendor/lib64/vendor.nxp.hardware.nfc@2.0.so
+vendor/lib/nfc_nci.nqx.default.hw.so
+vendor/bin/hw/vendor.nxp.hardware.nfc@2.0-service
+vendor/lib64/nfc_nci.nqx.default.hw.so
+vendor/lib64/se_nq_extn_client.so
 vendor/etc/libnfc-mtp-SN100.conf
 vendor/etc/libnfc-nci.conf
 vendor/etc/libnfc-qrd-SN100.conf
-vendor/lib/libsn100u_fw.so:vendor/lib64/libsn100u_fw.so
+vendor/lib64/libsn100u_fw.so
 
 # Peripheral manager
 vendor/bin/pm-proxy
