@@ -82,6 +82,10 @@ function blob_fixup() {
             # which aborts on R+ libhidlbase. NOP the call.
             "${SIGSCAN}" -p "80 00 80 52 21 00 80 52 27 0B 00 94" -P "80 00 80 52 21 00 80 52 1F 20 03 D5" -f "${2}"
             ;;
+        vendor/lib/mediadrm/libwvdrmengine.so | vendor/lib64/mediadrm/libwvdrmengine.so | vendor/lib64/libwvhidl.so)
+            [ "$2" = "" ] && return 0
+            "${PATCHELF}" --add-needed "libcrypto_shim.so" "${2}"
+            ;;
         *)
             return 1
             ;;
