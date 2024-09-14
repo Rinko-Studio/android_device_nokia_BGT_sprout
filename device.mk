@@ -131,15 +131,9 @@ PRODUCT_PACKAGES += \
     audio.primary.lito \
     audio.r_submix.default \
     audio.usb.default \
-    libbatterylistener \
-    libcomprcapture \
-    libhdmiedid \
-    libhfp \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
-    libsndmonitor \
-    libtinycompress \
     libvolumelistener
 
 PRODUCT_COPY_FILES += \
