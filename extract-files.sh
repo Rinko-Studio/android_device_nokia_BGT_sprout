@@ -71,6 +71,10 @@ function blob_fixup() {
             "${SIGSCAN}" -p "99 01 00 34 1B 07 80 52 F6 CB 40 91" -P "99 01 00 34 1B 23 80 52 F6 CB 40 91" -f "${2}"
             "${SIGSCAN}" -p "D9 F6 7E D3 9C 43 05 91" -P "D9 EA 7B D3 9C 43 05 91" -f "${2}"
             ;;
+        vendor/etc/seccomp_policy/atfwd@2.0.policy)
+            [ "$2" = "" ] && return 0
+            grep -q "gettid: 1" "${2}" || echo "gettid: 1" >>"${2}"
+            ;;
         vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so)
             [ "$2" = "" ] && return 0
             # RegisterIPostProcService() calls configureRpcThreadpool(4, true)
