@@ -32,6 +32,9 @@ PRODUCT_PACKAGES += \
     SystemUIOverlayBGT_sprout \
     TelephonyOverlayBGT_sprout
 
+PRODUCT_PACKAGES += \
+    NcmTetheringOverlay
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
