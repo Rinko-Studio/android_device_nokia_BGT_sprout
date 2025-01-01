@@ -201,7 +201,6 @@ $(call inherit-product, vendor/qcom/opensource/dataservices/dataservices_vendor_
 PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@3.0-impl-qti-display \
     android.hardware.graphics.mapper@4.0-impl-qti-display \
-    gralloc.lito \
     libtinyxml \
     vendor.qti.hardware.display.allocator-service \
     vendor.qti.hardware.display.composer-service \
