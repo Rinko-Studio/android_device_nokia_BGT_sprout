@@ -394,9 +394,12 @@ PRODUCT_PACKAGES += \
 
 
 # USB
-$(call inherit-product, vendor/qcom/opensource/usb/vendor_product.mk)
+PRODUCT_PACKAGES += \
+    init.qcom.usb.rc \
+    init.qcom.usb.sh
 
-TARGET_KERNEL_VERSION := 4.19
+PRODUCT_PACKAGES += \
+    android.hardware.usb-service.qti
 
 # Vibrator
 $(call inherit-product, vendor/qcom/opensource/vibrator/vibrator-vendor-product.mk)
