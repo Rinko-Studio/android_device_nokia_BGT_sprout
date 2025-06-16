@@ -55,6 +55,8 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'vendor/etc/seccomp_policy/atfwd@2.0.policy': blob_fixup()
         .add_line_if_missing('gettid: 1'),
+    ('vendor/lib/hw/audio.primary.lito.so', 'vendor/lib64/hw/audio.primary.lito.so', 'vendor/lib/hw/sound_trigger.primary.lito.so', 'vendor/lib64/hw/sound_trigger.primary.lito.so', 'vendor/lib/liba2dpoffload.so', 'vendor/lib64/liba2dpoffload.so', 'vendor/lib/libbatterylistener.so', 'vendor/lib64/libbatterylistener.so', 'vendor/lib/libcirrusspkrprot.so', 'vendor/lib64/libcirrusspkrprot.so', 'vendor/lib/libcomprcapture.so', 'vendor/lib64/libcomprcapture.so', 'vendor/lib/libexthwplugin.so', 'vendor/lib64/libexthwplugin.so', 'vendor/lib/libhdmiedid.so', 'vendor/lib64/libhdmiedid.so', 'vendor/lib/libhdmipassthru.so', 'vendor/lib64/libhdmipassthru.so', 'vendor/lib/libhfp.so', 'vendor/lib64/libhfp.so', 'vendor/lib/libsndmonitor.so', 'vendor/lib64/libsndmonitor.so', 'vendor/lib/libspkrprot.so', 'vendor/lib64/libspkrprot.so', 'vendor/lib/libssrec.so', 'vendor/lib64/libssrec.so'): blob_fixup()
+        .replace_needed('libaudioroute.so', 'libaudioroute-v34.so'),
     ('vendor/lib/mediadrm/libwvdrmengine.so', 'vendor/lib64/mediadrm/libwvdrmengine.so', 'vendor/lib64/libwvhidl.so'): blob_fixup()
         .add_needed('libcrypto_shim.so'),
     ('vendor/lib/nfc_nci.nqx.default.hw.so', 'vendor/lib64/nfc_nci.nqx.default.hw.so'): blob_fixup()
