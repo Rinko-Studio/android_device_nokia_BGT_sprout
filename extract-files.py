@@ -81,6 +81,8 @@ blob_fixups: blob_fixups_user_type = {
     # which aborts on R+ libhidlbase. NOP the call.
     'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so': blob_fixup()
         .sig_replace('80 00 80 52 21 00 80 52 27 0B 00 94', '80 00 80 52 21 00 80 52 1F 20 03 D5'),
+    ('vendor/lib64/libdpps.so', 'vendor/lib64/liblearningmodule.so'): blob_fixup()
+        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
