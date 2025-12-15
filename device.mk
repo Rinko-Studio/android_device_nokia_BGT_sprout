@@ -29,6 +29,7 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayBGT_sprout \
     LauncherOverlayBGT_sprout \
     LineageSDKOverlayBGT_sprout \
+    RinkoSettingsProviderOverlayBGT_sprout \
     SettingsOverlayBGT_sprout \
     SystemUIOverlayBGT_sprout \
     TelephonyOverlayBGT_sprout
