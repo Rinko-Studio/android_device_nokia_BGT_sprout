@@ -1,0 +1,4 @@
+runtime_resource_overlay {
+    name: "LauncherOverlayBGT_sprout",
+    product_specific: true,
+}

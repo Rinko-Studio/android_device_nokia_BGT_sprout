@@ -27,6 +27,7 @@ PRODUCT_PACKAGES += \
     ApertureOverlayBGT_sprout \
     CarrierConfigOverlayBGT_sprout \
     FrameworkResOverlayBGT_sprout \
+    LauncherOverlayBGT_sprout \
     LineageSDKOverlayBGT_sprout \
     SettingsOverlayBGT_sprout \
     SystemUIOverlayBGT_sprout \
