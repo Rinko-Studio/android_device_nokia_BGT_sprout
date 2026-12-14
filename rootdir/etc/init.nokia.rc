@@ -53,3 +53,7 @@ on post-fs-data
 
     mkdir /persist/data/tz 0700 system system
     mkdir /persist/data/app_g 0700 system system
+
+    # NFC
+    mkdir /data/vendor/nfc 0770 nfc nfc
+    mkdir /data/vendor/nfc/param 0770 nfc nfc
