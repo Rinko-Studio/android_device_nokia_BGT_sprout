@@ -55,6 +55,15 @@ fi
 
 function blob_fixup() {
     case "${1}" in
+        vendor/lib64/hw/camera.qcom.so)
+            # EEPROMData: HMD's sunny_ov12d2q_wide_eeprom path writes 4 extra
+            # settings per memory map entry that aren't counted when sizing
+            # the settings (56 bytes each) and data (4 bytes each) arrays.
+            # Scudo puts large blocks right before a guard page, so the
+            # overflow segfaults. Grow the arrays to 280 and 32 bytes/entry.
+            "${SIGSCAN}" -p "99 01 00 34 1B 07 80 52 F6 CB 40 91" -P "99 01 00 34 1B 23 80 52 F6 CB 40 91" -f "${2}"
+            "${SIGSCAN}" -p "D9 F6 7E D3 9C 43 05 91" -P "D9 EA 7B D3 9C 43 05 91" -f "${2}"
+            ;;
         vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so)
             # RegisterIPostProcService() calls configureRpcThreadpool(4, true)
             # after the provider's binder threadpool is already started,
