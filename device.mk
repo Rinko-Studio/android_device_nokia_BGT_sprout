@@ -22,8 +22,10 @@ KERNEL_PREBUILT := device/nokia/BGT_sprout-prebuilt
 
 # Overlays
 PRODUCT_PACKAGES += \
+    ApertureOverlayBGT_sprout \
     CarrierConfigOverlayBGT_sprout \
     FrameworkResOverlayBGT_sprout \
+    LineageSDKOverlayBGT_sprout \
     SettingsOverlayBGT_sprout \
     SystemUIOverlayBGT_sprout \
     TelephonyOverlayBGT_sprout

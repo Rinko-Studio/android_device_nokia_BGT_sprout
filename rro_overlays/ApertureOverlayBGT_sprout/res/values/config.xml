@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Camera IDs exposed by CamX:
+         0: rear main (s5kgw1, 5.42mm)
+         1: front (ov24b1q)
+         2: rear ultra wide (ov12d2q, 2.75mm)
+         3: rear macro (gc2375h, 1.77mm, colour calibrated)
+         4: rear depth (gc2375h, 1.77mm, uncalibrated)
+         5: logical main + ultra wide (zoom ratio 1.0x-10x only) -->
+    <bool name="config_enableAuxCameras">true</bool>
+
+    <!-- The depth sensor is useless as a standalone camera. -->
+    <string-array name="config_ignoredAuxCameraIds" translatable="false">
+        <item>4</item>
+    </string-array>
+
+    <!-- Keep the logical camera (5) ignored: it can't zoom below 1.0x,
+         so the standalone ultra wide (2) is the better choice. -->
+    <bool name="config_ignoreLogicalAuxCameras">true</bool>
+</resources>
