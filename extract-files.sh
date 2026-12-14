@@ -56,7 +56,10 @@ fi
 function blob_fixup() {
     case "${1}" in
         vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so)
-            "${SIGSCAN}" -p "E4 0A 00 94" -P "1F 20 03 D5" -f "${2}"
+            # RegisterIPostProcService() calls configureRpcThreadpool(4, true)
+            # after the provider's binder threadpool is already started,
+            # which aborts on R+ libhidlbase. NOP the call.
+            "${SIGSCAN}" -p "80 00 80 52 21 00 80 52 27 0B 00 94" -P "80 00 80 52 21 00 80 52 1F 20 03 D5" -f "${2}"
             ;;
     esac
 }
