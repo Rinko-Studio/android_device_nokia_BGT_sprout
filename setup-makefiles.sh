@@ -28,7 +28,6 @@ source "${HELPER}"
 function vendor_imports() {
     cat <<EOF >>"$1"
 		"device/nokia/BGT_sprout",
-		"hardware/qcom-caf/common/libqti-perfd-client",
 		"hardware/qcom-caf/sm8250",
 		"hardware/qcom-caf/wlan",
 		"vendor/qcom/opensource/commonsys/display",
