@@ -18,7 +18,6 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-6144-dalvik-heap.mk)
 
 # Get non-open-source specific aspects
 $(call inherit-product, vendor/nokia/BGT_sprout/BGT_sprout-vendor.mk)
-KERNEL_PREBUILT := device/nokia/BGT_sprout-prebuilt
 
 # Overlays
 PRODUCT_PACKAGES += \
@@ -273,10 +272,6 @@ PRODUCT_PACKAGES += \
     libhwbinder \
     libhwbinder.vendor
 
-# Kernel
-PRODUCT_COPY_FILES += \
-    $(KERNEL_PREBUILT)/kernel/dtb.img:dtb.img
-
 # Init scripts
 PRODUCT_PACKAGES += \
     fstab.default \
@@ -507,7 +502,3 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     $(LOCAL_PATH)/wifi/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/WCNSS_qcom_cfg.ini \
     $(LOCAL_PATH)/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
-
-# Vendor boot modules
-PRODUCT_COPY_FILES += \
-    $(call find-copy-subdir-files,*,$(KERNEL_PREBUILT)/modules/,$(TARGET_COPY_OUT_VENDOR)/lib/modules)

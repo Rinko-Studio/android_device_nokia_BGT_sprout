@@ -5,7 +5,6 @@
 #
 
 DEVICE_PATH := device/nokia/BGT_sprout
-KERNEL_PREBUILT := device/nokia/BGT_sprout-prebuilt
 
 # A/B
 AB_OTA_UPDATER := true
@@ -56,22 +55,21 @@ BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_MKBOOTIMG_ARGS := --header_version $(BOARD_BOOT_HEADER_VERSION)
-KERNEL_LD := LD=ld.lld
 TARGET_COMPILE_WITH_MSM_KERNEL := true
-TARGET_KERNEL_ADDITIONAL_FLAGS := DTC_EXT=$(shell pwd)/prebuilts/misc/linux-x86/dtc/dtc
+TARGET_KERNEL_ADDITIONAL_FLAGS := \
+    CROSS_COMPILE=aarch64-linux-gnu- \
+    CLANG_TRIPLE=aarch64-linux-gnu- \
+    CROSS_COMPILE_ARM32=arm-linux-gnueabi- \
+    DTC_EXT=$(shell pwd)/prebuilts/misc/linux-x86/dtc/dtc
 TARGET_KERNEL_APPEND_DTB := false
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_HEADER_ARCH := arm64
 
-TARGET_FORCE_PREBUILT_KERNEL := true
-TARGET_PREBUILT_KERNEL := $(KERNEL_PREBUILT)/kernel/Image
-TARGET_PREBUILT_DTB := $(KERNEL_PREBUILT)/kernel/dtb.img
-BOARD_PREBUILT_DTBOIMAGE := $(KERNEL_PREBUILT)/kernel/dtbo.img
-
-TARGET_KERNEL_CONFIG := gauguin_defconfig
 TARGET_KERNEL_CLANG_COMPILE := true
-TARGET_KERNEL_SOURCE := kernel/xiaomi/gauguin
+TARGET_KERNEL_CONFIG := vendor/groot-perf_defconfig
+TARGET_KERNEL_NO_GCC := true
+TARGET_KERNEL_SOURCE := kernel/nokia/BGT_sprout
 
 # Platform
 TARGET_BOARD_PLATFORM := lito
