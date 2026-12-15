@@ -55,6 +55,7 @@ function lib_to_package_fixup_vendor_variants() {
         libc2dcolorconvert | \
         libgrallocutils | \
         libplatformconfig | \
+        libril | \
         libwpa_client)
         ;;
     *)
