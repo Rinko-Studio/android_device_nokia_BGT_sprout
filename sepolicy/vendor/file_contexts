@@ -7,7 +7,6 @@
 
 # Camera
 /mnt/vendor/persist/camera(/.*)?                                        u:object_r:camera_persist_file:s0
-/vendor/bin/remosaic_daemon                                             u:object_r:remosaic_daemon_exec:s0
 
 # Charger
 /sys/devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-02/c440000.qcom,spmi:qcom,pm7250b@2:qcom,usb-pdphy@1700/typec/port0/data_role		u:object_r:vendor_sysfs_usb_supply:s0
