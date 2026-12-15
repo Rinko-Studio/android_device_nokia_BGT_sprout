@@ -177,9 +177,9 @@ PRODUCT_PACKAGES += \
     android.hardware.bluetooth.audio-impl
 
 # Camera
-# PRODUCT_PACKAGES += \
-#     android.hardware.camera.provider@2.4-impl \
-#     android.hardware.camera.provider@2.4-service_64
+PRODUCT_PACKAGES += \
+    android.hardware.camera.provider@2.4-impl \
+    android.hardware.camera.provider@2.4-service_64
 
 # Configstore
 PRODUCT_PACKAGES += \
