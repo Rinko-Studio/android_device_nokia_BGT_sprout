@@ -59,12 +59,12 @@ vendor/lib/libadsp_default_listener.so
 vendor/lib/libadsprpc.so
 vendor/lib/libmdsprpc.so
 vendor/lib/libsdsprpc.so
-vendor/lib/vendor.qti.hardware.dsp@1.0.so
+vendor/lib/vendor.qti.hardware.dsp@1.0.so;MODULE_SUFFIX=-vendor
 vendor/lib64/libadsp_default_listener.so
 vendor/lib64/libadsprpc.so
 vendor/lib64/libmdsprpc.so
 vendor/lib64/libsdsprpc.so
-vendor/lib64/vendor.qti.hardware.dsp@1.0.so
+vendor/lib64/vendor.qti.hardware.dsp@1.0.so;MODULE_SUFFIX=-vendor
 system_ext/lib/libsdsprpc_system.so
 system_ext/lib64/libsdsprpc_system.so
 system_ext/lib64/libmdsprpc_system.so
@@ -73,6 +73,8 @@ system_ext/lib64/libadsprpc_system.so
 system_ext/lib/libadsprpc_system.so
 system_ext/lib64/libcdsprpc_system.so
 system_ext/lib/libcdsprpc_system.so
+system_ext/lib/vendor.qti.hardware.dsp@1.0.so
+system_ext/lib64/vendor.qti.hardware.dsp@1.0.so
 
 # ADSP Modules
 vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDADV_Encoder.so
