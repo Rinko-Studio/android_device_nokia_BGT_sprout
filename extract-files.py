@@ -48,7 +48,6 @@ lib_fixups: lib_fixups_user_type = {
         'libgrallocutils',
         'libplatformconfig',
         'libril',
-        'libwpa_client',
     ): lib_fixup_remove,
 }
 
