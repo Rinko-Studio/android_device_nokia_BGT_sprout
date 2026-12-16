@@ -456,7 +456,6 @@ vendor/lib64/vendor.display.color@1.5.so|de239337ad42863e5eabeff196b20345d0dce00
 vendor/lib64/vendor.display.postproc@1.0.so|e94ad60150b7b6b1c09133c03341044a32cdfde7
 
 # DPM
-framework/tcmclient.jar
 system_ext/bin/dpmd
 system_ext/etc/dpm/dpm.conf
 system_ext/etc/init/dpmd.rc
