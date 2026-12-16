@@ -82,6 +82,15 @@ function blob_fixup() {
             # which aborts on R+ libhidlbase. NOP the call.
             "${SIGSCAN}" -p "80 00 80 52 21 00 80 52 27 0B 00 94" -P "80 00 80 52 21 00 80 52 1F 20 03 D5" -f "${2}"
             ;;
+        vendor/lib64/hw/com.qti.chi.override.so)
+            [ "$2" = "" ] && return 0
+            # FillLogicalCameraCaps() clears the first byte of the
+            # android.logicalMultiCamera.physicalIds buffer after every
+            # physical id it copies, so camera 5 reports "\0\0" "2\0"
+            # instead of "0\0" "2\0". The framework splits that into an
+            # empty physical id, which crashes CameraX apps. NOP the store.
+            "${SIGSCAN}" -p "7B 63 00 91 7F 02 17 EB FF 43 03 39" -P "7B 63 00 91 7F 02 17 EB 1F 20 03 D5" -f "${2}"
+            ;;
         vendor/lib/nfc_nci.nqx.default.hw.so | vendor/lib64/nfc_nci.nqx.default.hw.so)
             [ "$2" = "" ] && return 0
             "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
