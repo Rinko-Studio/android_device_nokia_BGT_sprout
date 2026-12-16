@@ -19,6 +19,6 @@ PRODUCT_BRAND := Nokia
 PRODUCT_DEVICE := BGT_sprout
 PRODUCT_MANUFACTURER := HMD Global
 PRODUCT_MODEL := Nokia 8.3 5G
-PRODUCT_NAME := lineage_BGT_sprout
+PRODUCT_NAME := rinko_BGT_sprout
 
 PRODUCT_GMS_CLIENTID_BASE := android-nokia

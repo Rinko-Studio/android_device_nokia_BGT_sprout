@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_BGT_sprout.mk
+    $(LOCAL_DIR)/rinko_BGT_sprout.mk
