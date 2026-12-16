@@ -5,6 +5,9 @@
 # Bluetooth
 /vendor/bin/init\.mi\.btmac\.sh                                         u:object_r:vendor_qti_init_shell_exec:s0
 
+# Boot control
+/vendor/bin/hw/android\.hardware\.boot-service\.qti\.BGT_sprout        u:object_r:hal_bootctl_default_exec:s0
+
 # Camera
 /mnt/vendor/persist/camera(/.*)?                                        u:object_r:camera_persist_file:s0
 

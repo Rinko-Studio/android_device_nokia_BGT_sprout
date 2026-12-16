@@ -55,8 +55,8 @@ AB_OTA_POSTINSTALL_CONFIG += \
 
 # Boot control
 PRODUCT_PACKAGES += \
-    android.hardware.boot-service.qti \
-    android.hardware.boot-service.qti.recovery
+    android.hardware.boot-service.qti.BGT_sprout \
+    android.hardware.boot-service.qti.recovery.BGT_sprout
 
 PRODUCT_PACKAGES_DEBUG += \
     bootctl

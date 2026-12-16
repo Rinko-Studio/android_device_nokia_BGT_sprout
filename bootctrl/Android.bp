@@ -14,9 +14,25 @@
 // limitations under the License.
 //
 
-cc_library_shared {
-    name: "android.hardware.boot@1.1-impl-qti",
-    stem: "android.hardware.boot@1.0-impl-1.1-qti",
-    defaults: ["android.hardware.boot@1.1-impl-qti_defaults"],
+// AIDL bootctrl from hardware/qcom-caf/bootctrl, linked against our
+// gpt-utils: the generic one swaps partitions this device does not have
+// slotted (keystore, msadp, apdp, ...) and misses core_nhlos.
+//
+// hardware/qcom-caf/bootctrl is always in PRODUCT_SOONG_NAMESPACES, so use
+// our own file names: reusing its stems makes both modules install to the
+// same path, and Make picks the generic binary.
+cc_binary {
+    name: "android.hardware.boot-service.qti.BGT_sprout",
+    defaults: ["android.hardware.boot-service.qti.common"],
+    init_rc: ["android.hardware.boot-service.qti.BGT_sprout.rc"],
+    vendor: true,
+    static_libs: ["libgptutils.nokia_lito"],
+}
+
+cc_binary {
+    name: "android.hardware.boot-service.qti.recovery.BGT_sprout",
+    defaults: ["android.hardware.boot-service.qti.common"],
+    init_rc: ["android.hardware.boot-service.qti.recovery.BGT_sprout.rc"],
+    recovery: true,
     static_libs: ["libgptutils.nokia_lito"],
 }
