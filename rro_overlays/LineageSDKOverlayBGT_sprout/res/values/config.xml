@@ -7,6 +7,6 @@
 <resources>
     <!-- Expose the aux cameras (ultra wide, macro) to Aperture. -->
     <string-array name="config_cameraAuxPackageAllowList" translatable="false">
-        <item>org.lineageos.aperture</item>
+        <item>org.rinko.aperture</item>
     </string-array>
 </resources>

@@ -5,9 +5,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="lineageos.platform.overlay.BGT_sprout">
+    package="rinko.platform.overlay.BGT_sprout">
     <application android:hasCode="false" />
     <overlay
-        android:targetPackage="lineageos.platform"
+        android:targetPackage="rinko.platform"
         android:isStatic="true" />
 </manifest>
